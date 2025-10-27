@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kelompok 8 Prototype</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo-container">
+    <h1 class="logo">📘 FISIP Room Booking</h1>
+    <img src="picture/Logo Universitas Mulawarman.png" alt="Logo Unmul" class="logo-img">
+  </div>
+
+  <nav class="nav-menu">
+    <ul class="nav-links">
+      <li><a href="#">Beranda</a></li>
+      <li><a href="#">Gedung</a></li>
+      <li><a href="#">Status Ruang</a></li>
+      <li><a href="#">Login</a></li>
+    </ul>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+  </nav>
+</header>
+
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Sistem Pemesanan Ruang Kelas Realtime</h2>
+      <p>Fakultas Ilmu Sosial dan Ilmu Politik – Universitas Mulawarman</p>
+      <p><strong>Jam Operasional:</strong> 08.00 – 17.00</p>
+      <button class="btn-primary">Mulai Booking</button>
+    </div>
+  </section>
+
+  <!-- ROOM SECTION -->
+  <section class="rooms">
+    <h2>Daftar Status Ruang Kelas FISIP Unmul</h2>
+
+    <!-- ========== GEDUNG D9 ========== -->
+    <div class="building" id="gedung-d9">
+      <h3>🏫 Gedung D9</h3>
+      <p><em>Ruang 1–7.</em></p>
+      <div class="room-list">
+        <!-- D9 Rooms -->
+        <div class="room-card"><h4>Ruang 1</h4><p>Status: <span class="status available">Tersedia</span></p><p>Jam Kosong: 08.00 – 09.40</p><button class="btn-secondary">Booking</button></div>
+        <div class="room-card"><h4>Ruang 2</h4><p>Status: <span class="status booked">Terpakai</span></p><p>Jam Kosong: 15.20 – 17.00</p><button class="btn-disabled" disabled>Sudah Dipesan</button></div>
+        <div class="room-card"><h4>Ruang 3</h4><p>Status: <span class="status available">Tersedia</span></p><p>Jam Kosong: 11.40 – 13.20</p><button class="btn-secondary">Booking</button></div>
+        <div class="room-card"><h4>Ruang 4</h4><p>Status: <span class="status available">Tersedia</span></p><p>Jam Kosong: 13.30 – 15.10</p><button class="btn-secondary">Booking</button></div>
+        <div class="room-card"><h4>Ruang 5</h4><p>Status: <span class="status booked">Terpakai</span></p><p>Jam Kosong: 09.50 – 11.30</p><button class="btn-disabled" disabled>Sudah Dipesan</button></div>
+        <div class="room-card"><h4>Ruang 6</h4><p>Status: <span class="status available">Tersedia</span></p><p>Jam Kosong: 15.20 – 17.00</p><button class="btn-secondary">Booking</button></div>
+        <div class="room-card"><h4>Ruang 7</h4><p>Status: <span class="status available">Tersedia</span></p><p>Jam Kosong: 08.00 – 09.40</p><button class="btn-secondary">Booking</button></div>
+      </div>
+    </div>
+
+    <!-- ========== GEDUNG D8 ========== -->
+    <div class="building" id="gedung-d8">
+      <h3>🏫 Gedung D8</h3>
+      <p><em>Ruang 9–13.</em></p>
+      <div class="room-list">
+        <!-- D8 Rooms -->
+        <div class="room-card"><h4>Ruang 9</h4><p>Status: <span class="status booked">Terpakai</span></p><p>Jam Kosong: 13.30 – 15.10</p><button class="btn-disabled" disabled>Sudah Dipesan</button></div>
+        <div class="room-card"><h4>Ruang 10</h4><p>Status: <span class="status available">Tersedia</span></p><p>Jam Kosong: 09.50 – 11.30</p><button class="btn-secondary">Booking</button></div>
+        <div class="room-card"><h4>Ruang 11</h4><p>Status: <span class="status available">Tersedia</span></p><p>Jam Kosong: 15.20 – 17.00</p><button class="btn-secondary">Booking</button></div>
+        <div class="room-card"><h4>Ruang 12</h4><p>Status: <span class="status booked">Terpakai</span></p><p>Jam Kosong: 08.00 – 09.40</p><button class="btn-disabled" disabled>Sudah Dipesan</button></div>
+        <div class="room-card"><h4>Ruang 13</h4><p>Status: <span class="status available">Tersedia</span></p><p>Jam Kosong: 11.40 – 13.20</p><button class="btn-secondary">Booking</button></div>
+      </div>
+    </div>
+
+    <!-- ========== GEDUNG D6 ========== -->
+    <div class="building" id="gedung-d6">
+      <h3>🏫 Gedung D6</h3>
+      <p><em>Ruang 20–26</em></p>
+      <div class="room-list">
+        <!-- D6 Rooms -->
+        <div class="room-card"><h4>Ruang 20</h4><p>Status: <span class="status available">Tersedia</span></p><p>Jam Kosong: 15.20 – 17.00</p><button class="btn-secondary">Booking</button></div>
+        <div class="room-card"><h4>Ruang 21</h4><p>Status: <span class="status booked">Terpakai</span></p><p>Jam Kosong: 09.50 – 11.30</p><button class="btn-disabled" disabled>Sudah Dipesan</button></div>
+        <div class="room-card"><h4>Ruang 22</h4><p>Status: <span class="status available">Tersedia</span></p><p>Jam Kosong: 11.40 – 13.20</p><button class="btn-secondary">Booking</button></div>
+        <div class="room-card"><h4>Ruang 23</h4><p>Status: <span class="status available">Tersedia</span></p><p>Jam Kosong: 13.30 – 15.10</p><button class="btn-secondary">Booking</button></div>
+        <div class="room-card"><h4>Ruang 24</h4><p>Status: <span class="status available">Tersedia</span></p><p>Jam Kosong: 15.20 – 17.00</p><button class="btn-secondary">Booking</button></div>
+        <div class="room-card"><h4>Ruang 25</h4><p>Status: <span class="status booked">Terpakai</span></p><p>Jam Kosong: 08.00 – 09.40</p><button class="btn-disabled" disabled>Sudah Dipesan</button></div>
+        <div class="room-card"><h4>Ruang 26</h4><p>Status: <span class="status available">Tersedia</span></p><p>Jam Kosong: 09.50 – 11.30</p><button class="btn-secondary">Booking</button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Kelompok 8 | Sistem Pemesanan Ruang Kelas</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Toggle menu for mobile
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+  </script>
+</body>
+</html>

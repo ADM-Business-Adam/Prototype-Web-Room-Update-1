@@ -1,0 +1,292 @@
+/* ====== RESET & GLOBAL ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #eef2f7, #dce3f1);
+  color: #333;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ====== NAVBAR ====== */
+.navbar {
+  background: #1e2a5e;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: 600;
+
+}/* ====== LOGO DI NAVBAR ====== */
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  width: 40px; /* bisa kamu ubah sesuka kamu, misal 30px atau 50px */
+  height: 40px;
+  object-fit: contain;
+}
+
+.logo {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+/* Desktop menu */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffd700;
+}
+
+/* Mobile menu toggle */
+.menu-toggle {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Mobile menu active */
+.nav-links.active {
+  display: flex;
+  flex-direction: column;
+  background: #1e2a5e;
+  position: absolute;
+  top: 60px;
+  right: 0;
+  width: 100%;
+  text-align: center;
+  gap: 20px;
+  padding: 20px 0;
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ====== HERO SECTION ====== */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(to right, #324ea8, #1e2a5e);
+  color: #fff;
+}
+
+.hero-text h2 {
+  font-size: clamp(1.6rem, 3vw, 2.3rem);
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  font-size: clamp(0.9rem, 2vw, 1.05rem);
+  margin-bottom: 8px;
+}
+
+.btn-primary {
+  background: #ffd700;
+  color: #1e2a5e;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 15px;
+}
+
+.btn-primary:hover {
+  background: #ffce00;
+  transform: scale(1.05);
+}
+
+/* ====== ROOMS SECTION ====== */
+.rooms {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.rooms h2 {
+  font-size: clamp(1.4rem, 3vw, 1.8rem);
+  margin-bottom: 35px;
+  color: #1e2a5e;
+}
+
+/* ====== BUILDINGS ====== */
+.building {
+  background: #fff;
+  border-radius: 12px;
+  margin-bottom: 45px;
+  padding: 25px 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+/* Warna berbeda tiap gedung */
+#gedung-d9 { border-left: 6px solid #1e2a5e; background: #f4f7ff; }
+#gedung-d8 { border-left: 6px solid #2b48c4; background: #f6f5ff; }
+#gedung-d6 { border-left: 6px solid #0086d1; background: #f3fbff; }
+
+.building h3 {
+  font-size: clamp(1.3rem, 2.5vw, 1.6rem);
+  color: #1e2a5e;
+  margin-bottom: 8px;
+}
+
+.building p {
+  color: #555;
+  font-size: clamp(0.9rem, 1.5vw, 1rem);
+  margin-bottom: 15px;
+}
+
+/* ====== ROOM GRID ====== */
+.room-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  justify-content: center;
+}
+
+.room-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #dce3f1;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.room-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.room-card h4 {
+  color: #1e2a5e;
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  margin-bottom: 8px;
+}
+
+.room-card p {
+  font-size: clamp(0.85rem, 1.8vw, 0.95rem);
+  margin-bottom: 6px;
+}
+
+.status {
+  font-weight: bold;
+}
+
+.status.available { color: green; }
+.status.booked { color: red; }
+
+/* ====== BUTTONS ====== */
+.btn-secondary {
+  background: #1e2a5e;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: clamp(0.8rem, 2vw, 0.9rem);
+}
+
+.btn-secondary:hover {
+  background: #2d3c88;
+  transform: scale(1.05);
+}
+
+.btn-disabled {
+  background: #aaa;
+  color: #eee;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 5px;
+  cursor: not-allowed;
+  font-size: clamp(0.8rem, 2vw, 0.9rem);
+}
+
+/* ====== FOOTER ====== */
+footer {
+  background: #1e2a5e;
+  color: white;
+  text-align: center;
+  padding: 15px 10px;
+  font-size: clamp(0.8rem, 2vw, 0.9rem);
+  margin-top: 50px;
+}
+
+/* ====== RESPONSIVE BREAKPOINTS ====== */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .rooms {
+    padding: 30px 15px;
+  }
+
+  .room-list {
+    gap: 15px;
+  }
+}
+
+/* HP (menu toggle aktif) */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .navbar {
+    padding: 12px 20px;
+  }
+
+  .hero {
+    padding: 40px 15px;
+  }
+
+  .room-card {
+    width: 100%;
+  }
+
+  .rooms h2 {
+    margin-bottom: 25px;
+  }
+}
